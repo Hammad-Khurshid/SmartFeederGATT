@@ -59,57 +59,22 @@ streamlit run dashboard.py
 
 The dashboard will open in your browser at `http://localhost:8501`.
 
-### Step 4: Test a Feed
-
-1. In the dashboard, go to the **Feed Control** tab
-2. Set feed amount to 10g
-3. Click **Feed Now**
-4. Watch the feed level decrease and logs update
-
-### Step 5: Test BLE Connection (Optional)
+### Step 4: Test BLE Connection (Optional)
 
 1. In the dashboard, go to **BLE Control** tab
 2. Ensure "BLE Advertising" is active
-3. Open nRF Connect or LightBlue on your phone
-4. Scan for "PetFeeder-EMU"
-5. Connect and explore characteristics
+3. Open SILABS on your phone
+4. Look for "macbook name""
+5. Connect and scroll to the bottom and expand service ending on 456
 
 **🎉 You're done!** The emulator is running and ready for testing.
-
-## 📁 Project Structure
-
-```
-Smart Feeder/
-├── src/                    # TypeScript source files
-│   ├── index.ts           # Main entry point
-│   ├── ble-server.ts      # BLE peripheral server
-│   ├── gatt-service.ts    # GATT service and characteristics
-│   ├── device-simulator.ts # Device state simulation
-│   └── websocket-bridge.ts # WebSocket bridge for Python
-├── dist/                   # Compiled JavaScript (generated)
-├── python-dashboard/       # Streamlit dashboard
-│   ├── dashboard.py       # Main dashboard UI
-│   └── requirements.txt   # Python dependencies
-├── tests/                  # Test files
-├── docs/                   # Documentation
-│   ├── architecture.md
-│   ├── ble-spec.md
-│   ├── setup.md
-│   ├── api-docs.md
-│   ├── simulation-guide.md
-│   ├── extend.md
-│   └── troubleshoot.md
-├── package.json
-├── tsconfig.json
-└── README.md
-```
 
 ## 🏗️ Architecture
 
 ```
 ┌─────────────────┐
 │  Mobile App     │
-│  (nRF Connect)  │
+│  (SIlabs)  │
 └────────┬────────┘
          │ BLE GATT
          │
